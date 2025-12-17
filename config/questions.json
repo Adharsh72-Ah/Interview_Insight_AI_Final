@@ -1,0 +1,203 @@
+{
+  "templates": [
+    {
+      "name": "HR",
+      "description": "Behavioral and HR interview covering soft skills, experience, and culture fit",
+      "question_count": 5,
+      "total_time": 600,
+      "questions": [
+        {
+          "id": 1,
+          "category": "HR",
+          "question_text": "Tell me about yourself and your professional background.",
+          "difficulty": "easy",
+          "order": 1,
+          "time_limit": 120,
+          "follow_up_enabled": true
+        },
+        {
+          "id": 2,
+          "category": "HR",
+          "question_text": "Describe a challenging situation you faced at work and how you resolved it.",
+          "difficulty": "medium",
+          "order": 2,
+          "time_limit": 120,
+          "follow_up_enabled": true
+        },
+        {
+          "id": 3,
+          "category": "HR",
+          "question_text": "Why are you interested in joining our company?",
+          "difficulty": "easy",
+          "order": 3,
+          "time_limit": 120,
+          "follow_up_enabled": true
+        },
+        {
+          "id": 4,
+          "category": "HR",
+          "question_text": "How do you handle conflicts with team members?",
+          "difficulty": "medium",
+          "order": 4,
+          "time_limit": 120,
+          "follow_up_enabled": true
+        },
+        {
+          "id": 5,
+          "category": "HR",
+          "question_text": "What are your strengths and weaknesses?",
+          "difficulty": "medium",
+          "order": 5,
+          "time_limit": 120,
+          "follow_up_enabled": true
+        }
+      ]
+    },
+    {
+      "name": "Technical",
+      "description": "Technical skills assessment covering programming, problem-solving, and system design",
+      "question_count": 5,
+      "total_time": 900,
+      "questions": [
+        {
+          "id": 6,
+          "category": "Technical",
+          "question_text": "Explain the difference between SQL and NoSQL databases and when you would use each.",
+          "difficulty": "medium",
+          "order": 1,
+          "time_limit": 180,
+          "follow_up_enabled": true
+        },
+        {
+          "id": 7,
+          "category": "Technical",
+          "question_text": "Describe microservices architecture and its advantages over monolithic architecture.",
+          "difficulty": "hard",
+          "order": 2,
+          "time_limit": 180,
+          "follow_up_enabled": true
+        },
+        {
+          "id": 8,
+          "category": "Technical",
+          "question_text": "How would you optimize a slow database query?",
+          "difficulty": "medium",
+          "order": 3,
+          "time_limit": 180,
+          "follow_up_enabled": true
+        },
+        {
+          "id": 9,
+          "category": "Technical",
+          "question_text": "Explain RESTful API design principles and best practices.",
+          "difficulty": "medium",
+          "order": 4,
+          "time_limit": 180,
+          "follow_up_enabled": true
+        },
+        {
+          "id": 10,
+          "category": "Technical",
+          "question_text": "Describe your experience with version control systems like Git.",
+          "difficulty": "easy",
+          "order": 5,
+          "time_limit": 120,
+          "follow_up_enabled": true
+        }
+      ]
+    },
+    {
+      "name": "Managerial",
+      "description": "Leadership interview for managerial and leadership positions",
+      "question_count": 5,
+      "total_time": 600,
+      "questions": [
+        {
+          "id": 11,
+          "category": "Managerial",
+          "question_text": "Tell me about your management philosophy and leadership style.",
+          "difficulty": "medium",
+          "order": 1,
+          "time_limit": 120,
+          "follow_up_enabled": true
+        },
+        {
+          "id": 12,
+          "category": "Managerial",
+          "question_text": "How do you motivate and develop your team members?",
+          "difficulty": "medium",
+          "order": 2,
+          "time_limit": 120,
+          "follow_up_enabled": true
+        },
+        {
+          "id": 13,
+          "category": "Managerial",
+          "question_text": "Describe a time when you had to make a difficult decision that affected your team.",
+          "difficulty": "hard",
+          "order": 3,
+          "time_limit": 120,
+          "follow_up_enabled": true
+        },
+        {
+          "id": 14,
+          "category": "Managerial",
+          "question_text": "How do you handle underperforming team members?",
+          "difficulty": "medium",
+          "order": 4,
+          "time_limit": 120,
+          "follow_up_enabled": true
+        },
+        {
+          "id": 15,
+          "category": "Managerial",
+          "question_text": "What are your long-term career goals and how do you plan to achieve them?",
+          "difficulty": "easy",
+          "order": 5,
+          "time_limit": 120,
+          "follow_up_enabled": true
+        }
+      ]
+    }
+  ],
+  "scoring_rubric": {
+    "confidence_score": {
+      "description": "How confident the candidate appears",
+      "scale": "0-100",
+      "factors": ["Speaking pace", "Hesitations", "Use of filler words"]
+    },
+    "fluency_score": {
+      "description": "How well the response is articulated",
+      "scale": "0-100",
+      "factors": ["Clarity", "Grammar", "Coherence"]
+    },
+    "relevance_score": {
+      "description": "How well the response answers the question",
+      "scale": "0-100",
+      "factors": ["On-topic", "Completeness", "Use of examples"]
+    },
+    "expression_score": {
+      "description": "Body language and facial expressions",
+      "scale": "0-100",
+      "factors": ["Eye contact", "Posture", "Facial expressions"]
+    }
+  },
+  "feedback_templates": {
+    "excellent": {
+      "threshold": 80,
+      "message": "Excellent response! You demonstrated strong communication skills and provided specific, relevant examples."
+    },
+    "good": {
+      "threshold": 70,
+      "message": "Good response. Consider providing more specific examples to strengthen your answer."
+    },
+    "average": {
+      "threshold": 60,
+      "message": "Average response. Try to be more concise and focus on the most relevant aspects of the question."
+    },
+    "needs_improvement": {
+      "threshold": 0,
+      "message": "This response needs improvement. Take more time to think about your answer and provide concrete examples."
+    }
+  }
+}
